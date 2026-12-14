@@ -1,0 +1,553 @@
+/* SLMB CAFÉ - CSS3 STYLESHEET */
+
+/* 1. Basic reset and global styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background-color: #fff8ed;
+    color: #321b12;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+:root {
+    --brown: #321b12;
+    --deep-brown: #241108;
+    --gold: #d9a64e;
+    --cream: #fff1d6;
+    --light-cream: #fff8ed;
+    --text: #321b12;
+}
+
+/* 2. Header and navigation - Flexbox */
+.site-header {
+    background-color: var(--deep-brown);
+    color: var(--cream);
+    padding: 12px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--cream);
+    text-decoration: none;
+    font-size: 1.35rem;
+    font-weight: bold;
+}
+
+.brand img {
+    width: 66px;
+    height: 66px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.main-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+}
+
+.main-nav a {
+    color: var(--cream);
+    text-decoration: none;
+    font-size: 0.96rem;
+}
+
+.main-nav a:hover,
+.footer-links a:hover {
+    color: var(--gold);
+}
+
+/* 3. Hero section */
+.hero {
+    position: relative;
+    background-color: var(--deep-brown);
+    color: var(--cream);
+    overflow: hidden;
+}
+
+.hero-banner {
+    width: 100%;
+    height: auto;
+    max-height: 560px;
+    object-fit: cover;
+}
+
+.hero-content {
+    text-align: center;
+    padding: 35px 20px 45px;
+    background: linear-gradient(135deg, #2b150b, #5b321b);
+}
+
+.eyebrow {
+    color: #a36d2d;
+    letter-spacing: 2px;
+    font-size: 0.78rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.hero-content .eyebrow {
+    color: var(--gold);
+}
+
+.hero-content h1 {
+    font-size: clamp(2rem, 5vw, 3.4rem);
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.hero-content > p:not(.eyebrow):not(.welcome-message) {
+    margin-bottom: 18px;
+}
+
+.welcome-message {
+    margin-top: 15px;
+    color: var(--cream);
+}
+
+/* 4. Buttons */
+.button,
+.button-link {
+    display: inline-block;
+    border: 2px solid var(--gold);
+    border-radius: 6px;
+    background-color: var(--gold);
+    color: var(--deep-brown);
+    padding: 11px 20px;
+    font: inherit;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.button:hover,
+.button-link:hover {
+    background-color: var(--cream);
+    border-color: var(--cream);
+    transform: translateY(-2px);
+}
+
+.button-outline {
+    background-color: transparent;
+    color: var(--cream);
+}
+
+/* 5. Common section styling */
+.section {
+    padding: 68px 7%;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 32px;
+}
+
+.section-heading h2 {
+    color: var(--brown);
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    line-height: 1.25;
+    margin-bottom: 10px;
+}
+
+/* 6. About section */
+.about-section {
+    background-color: var(--light-cream);
+}
+
+.about-card {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 28px;
+    border-left: 5px solid var(--gold);
+    border-radius: 8px;
+    box-shadow: 0 5px 18px rgba(50, 27, 18, 0.08);
+}
+
+.about-card p + p {
+    margin-top: 14px;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 28px;
+}
+
+.feature {
+    text-align: center;
+    background-color: var(--cream);
+    padding: 22px 14px;
+    border-radius: 10px;
+}
+
+.feature span {
+    font-size: 2rem;
+}
+
+.feature h3 {
+    margin: 8px 0 4px;
+    color: var(--brown);
+}
+
+/* 7. Menu cards - CSS Grid */
+.menu-section {
+    background-color: #f5e7d4;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.menu-card {
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(50, 27, 18, 0.10);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 24px rgba(50, 27, 18, 0.18);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 205px;
+    object-fit: cover;
+}
+
+.menu-card-content {
+    padding: 18px;
+}
+
+.menu-card-content h3 {
+    color: var(--brown);
+    margin-bottom: 7px;
+}
+
+.menu-card-content p {
+    min-height: 50px;
+    color: #665247;
+}
+
+.menu-card-content strong {
+    display: inline-block;
+    color: #8a4b1e;
+    margin-top: 10px;
+    font-size: 1.1rem;
+}
+
+.menu-note,
+.small-note {
+    text-align: center;
+    color: #705b4e;
+    font-size: 0.85rem;
+    margin-top: 18px;
+}
+
+/* 8. Gallery - CSS Grid */
+.gallery-section {
+    background-color: var(--light-cream);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(50, 27, 18, 0.12);
+    transition: transform 0.3s ease;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.025);
+}
+
+/* 9. How it works */
+.steps-section {
+    background-color: #f5e7d4;
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.step-card {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 28px;
+    text-align: center;
+    border-bottom: 4px solid var(--gold);
+}
+
+.step-card span {
+    display: inline-block;
+    color: #9a5c24;
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.step-card h3 {
+    margin-bottom: 8px;
+}
+
+/* 10. Pricing table */
+.pricing-section {
+    background-color: var(--light-cream);
+}
+
+.table-wrapper {
+    max-width: 850px;
+    margin: 0 auto;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+}
+
+caption {
+    padding: 10px;
+    font-weight: bold;
+    color: var(--brown);
+}
+
+th,
+td {
+    padding: 14px 16px;
+    border: 1px solid #d7b98f;
+    text-align: left;
+}
+
+th {
+    background-color: var(--brown);
+    color: var(--cream);
+}
+
+tbody tr:nth-child(even) {
+    background-color: #fff3df;
+}
+
+/* 11. Contact section */
+.contact-section {
+    background-color: #f5e7d4;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 28px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.contact-details,
+#contactForm {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 26px;
+    box-shadow: 0 5px 18px rgba(50, 27, 18, 0.08);
+}
+
+.contact-details h3 {
+    margin-bottom: 14px;
+    color: var(--brown);
+}
+
+.contact-details p {
+    margin: 9px 0;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 18px;
+}
+
+.social-links a {
+    color: #75421f;
+    font-weight: bold;
+}
+
+.social-links a:hover {
+    color: #b07832;
+}
+
+#contactForm {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-field label {
+    font-weight: bold;
+    color: var(--brown);
+}
+
+.form-field input,
+.form-field textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #c9ad8b;
+    border-radius: 5px;
+    font: inherit;
+    background-color: #fffdf9;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+    outline: 2px solid var(--gold);
+    border-color: var(--gold);
+}
+
+.form-message {
+    color: #386b35;
+    font-weight: bold;
+}
+
+/* 12. Footer */
+.site-footer {
+    background-color: var(--deep-brown);
+    color: var(--cream);
+    text-align: center;
+    padding: 32px 15px;
+}
+
+.footer-brand {
+    display: inline-block;
+    color: var(--gold);
+    font-size: 1.6rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    margin: 14px 0;
+}
+
+.footer-links a {
+    color: var(--cream);
+    text-decoration: none;
+}
+
+.copyright {
+    font-size: 0.85rem;
+    margin-top: 12px;
+}
+
+/* 13. Responsive design - tablet */
+@media (max-width: 900px) {
+    .site-header {
+        flex-direction: column;
+    }
+
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .menu-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* 14. Responsive design - mobile */
+@media (max-width: 600px) {
+    .section {
+        padding: 48px 5%;
+    }
+
+    .main-nav {
+        gap: 8px 12px;
+    }
+
+    .main-nav a {
+        font-size: 0.88rem;
+    }
+
+    .hero-content {
+        padding: 28px 16px 35px;
+    }
+
+    .features,
+    .menu-grid,
+    .gallery-grid,
+    .steps-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-card img {
+        height: 220px;
+    }
+
+    .gallery-grid img {
+        height: 220px;
+    }
+
+    th,
+    td {
+        padding: 10px;
+    }
+
+    .contact-details,
+    #contactForm {
+        padding: 20px;
+    }
+}

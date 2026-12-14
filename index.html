@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SLMB Café - Coffee, Conversations, Happiness. Enjoy coffee, snacks and desserts.">
+    <title>SLMB Café | Coffee, Conversations, Happiness</title>
+
+    <!-- Favicon: uses the cafe logo -->
+    <link rel="icon" type="image/jpeg" href="images/slmb-logo.jpeg">
+
+    <!-- External CSS file -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- External JavaScript file -->
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <!-- 1. HEADER AND NAVIGATION -->
+    <header class="site-header">
+        <a class="brand" href="#home" aria-label="SLMB Café home">
+            <img src="images/slmb-logo.jpeg" alt="SLMB Café logo">
+            <span>SLMB Café</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#how-it-works">How It Works</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 2. HERO SECTION -->
+        <section class="hero" id="home" aria-label="Welcome to SLMB Café">
+            <img
+                class="hero-banner"
+                src="images/slmb-banner.jpeg"
+                alt="SLMB Café banner showing coffee, snacks and the tagline Coffee, Conversations, Happiness"
+            >
+            <div class="hero-content">
+                <p class="eyebrow">COFFEE • CONVERSATIONS • HAPPINESS</p>
+                <h1 id="welcome-heading">A little sip of happiness.</h1>
+                <p>Enjoy delicious coffee, fresh snacks and beautiful moments at SLMB Café.</p>
+                <a class="button-link" href="#menu">Explore Our Menu</a>
+                <button class="button button-outline" id="surpriseButton" type="button">
+                    Discover a café moment
+                </button>
+                <p id="welcome-message" class="welcome-message" aria-live="polite">
+                    Your cozy café corner is waiting for you.
+                </p>
+            </div>
+        </section>
+
+        <!-- 3. ABOUT / OUR STORY -->
+        <section class="section about-section" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">OUR STORY</p>
+                <h2>More than just a cup of coffee</h2>
+            </div>
+            <article class="about-card">
+                <p>
+                    Welcome to <strong>SLMB Café</strong>, a cozy place created for great coffee,
+                    tasty snacks and happy conversations. Whether you are meeting friends,
+                    taking a study break or enjoying a quiet moment, we want every visit to feel special.
+                </p>
+                <p>
+                    Our café brings together warm hospitality, comforting flavours and a relaxed
+                    atmosphere. Visit us for dine-in or choose takeaway when you are on the go.
+                </p>
+            </article>
+
+            <div class="features">
+                <div class="feature"><span aria-hidden="true">☕</span><h3>Great Coffee</h3><p>Comfort in every cup.</p></div>
+                <div class="feature"><span aria-hidden="true">🧁</span><h3>Tasty Snacks</h3><p>Delicious bites for every break.</p></div>
+                <div class="feature"><span aria-hidden="true">📶</span><h3>Free Wi-Fi</h3><p>A relaxed place to connect.</p></div>
+                <div class="feature"><span aria-hidden="true">🍽️</span><h3>Dine-In & Takeaway</h3><p>Enjoy your way.</p></div>
+            </div>
+        </section>
+
+        <!-- 4. PRODUCTS / SERVICES / WORK: AT LEAST SIX CARDS -->
+        <section class="section menu-section" id="menu">
+            <div class="section-heading">
+                <p class="eyebrow">MADE WITH CARE</p>
+                <h2>Our Special Menu</h2>
+                <p>Explore a few customer favourites from SLMB Café.</p>
+            </div>
+
+            <div class="menu-grid">
+                <article class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=700&q=80" alt="A cup of cappuccino coffee">
+                    <div class="menu-card-content"><h3>Cappuccino</h3><p>Espresso topped with steamed milk and foam.</p><strong>₹120</strong></div>
+                </article>
+                <article class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80" alt="Chilled iced coffee in a glass">
+                    <div class="menu-card-content"><h3>Cold Coffee</h3><p>A chilled and refreshing coffee treat.</p><strong>₹100</strong></div>
+                </article>
+                <article class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=80" alt="Crispy golden French fries">
+                    <div class="menu-card-content"><h3>French Fries</h3><p>Crispy fries served hot and fresh.</p><strong>₹90</strong></div>
+                </article>
+                <article class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=700&q=80" alt="Fresh sandwich cut into halves">
+                    <div class="menu-card-content"><h3>Veg Sandwich</h3><p>A tasty sandwich with fresh vegetables.</p><strong>₹110</strong></div>
+                </article>
+                <article class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=80" alt="Chocolate brownie dessert">
+                    <div class="menu-card-content"><h3>Chocolate Brownie</h3><p>A rich chocolate dessert for sweet cravings.</p><strong>₹80</strong></div>
+                </article>
+                <article class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=700&q=80" alt="Freshly baked pizza with toppings">
+                    <div class="menu-card-content"><h3>Cheese Pizza</h3><p>A cheesy favourite to share with friends.</p><strong>₹180</strong></div>
+                </article>
+            </div>
+            <p class="menu-note">Note: Menu items and prices are sample details for this lab project.</p>
+        </section>
+
+        <!-- 5. GALLERY / FEATURED WORK -->
+        <section class="section gallery-section" id="gallery">
+            <div class="section-heading">
+                <p class="eyebrow">A GLIMPSE OF SLMB</p>
+                <h2>Our Gallery</h2>
+                <p>Little moments, warm cups and tasty treats.</p>
+            </div>
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=900&q=80" alt="Freshly brewed coffee being prepared">
+                <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=80" alt="Warm and welcoming café interior">
+                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80" alt="Coffee cup on a café table">
+            </div>
+        </section>
+
+        <!-- 6. HOW IT WORKS -->
+        <section class="section steps-section" id="how-it-works">
+            <div class="section-heading">
+                <p class="eyebrow">SIMPLE AND EASY</p>
+                <h2>How It Works</h2>
+            </div>
+            <div class="steps-grid">
+                <article class="step-card"><span>01</span><h3>Choose</h3><p>Explore the menu and choose your favourites.</p></article>
+                <article class="step-card"><span>02</span><h3>Order</h3><p>Place your order at the café counter.</p></article>
+                <article class="step-card"><span>03</span><h3>Enjoy</h3><p>Relax and enjoy your coffee and snacks.</p></article>
+            </div>
+        </section>
+
+        <!-- 7. PRICING / PACKAGES: HTML TABLE WITH AT LEAST THREE ROWS -->
+        <section class="section pricing-section" id="pricing">
+            <div class="section-heading">
+                <p class="eyebrow">SAMPLE PRICE LIST</p>
+                <h2>Popular Picks & Prices</h2>
+            </div>
+            <div class="table-wrapper">
+                <table>
+                    <caption>SLMB Café sample menu prices</caption>
+                    <thead>
+                        <tr><th scope="col">Menu Item</th><th scope="col">Category</th><th scope="col">Price</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Cappuccino</td><td>Hot Beverage</td><td>₹120</td></tr>
+                        <tr><td>Cold Coffee</td><td>Cold Beverage</td><td>₹100</td></tr>
+                        <tr><td>French Fries</td><td>Snack</td><td>₹90</td></tr>
+                        <tr><td>Chocolate Brownie</td><td>Dessert</td><td>₹80</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 8. CONTACT / ENQUIRY -->
+        <section class="section contact-section" id="contact">
+            <div class="section-heading">
+                <p class="eyebrow">SAY HELLO</p>
+                <h2>Contact SLMB Café</h2>
+                <p>Have a question or suggestion? Send us a message.</p>
+            </div>
+
+            <div class="contact-layout">
+                <div class="contact-details">
+                    <h3>Visit Us</h3>
+                    <p><strong>Brand:</strong> SLMB Café</p>
+                    <p><strong>Location:</strong> Add your café location here</p>
+                    <p><strong>Email:</strong> hello@slmbcafe.example</p>
+                    <p><strong>Service:</strong> Dine-In & Takeaway</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                    </div>
+                    <p class="small-note">Replace the sample location and email with your approved project details.</p>
+                </div>
+
+                <form id="contactForm">
+                    <div class="form-field">
+                        <label for="customerName">Your Name</label>
+                        <input type="text" id="customerName" name="customerName" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="customerEmail">Email Address</label>
+                        <input type="email" id="customerEmail" name="customerEmail" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="customerMessage">Message</label>
+                        <textarea id="customerMessage" name="customerMessage" rows="5" placeholder="Write your message" required></textarea>
+                    </div>
+                    <button class="button" type="submit">Send Enquiry</button>
+                    <p id="form-message" class="form-message" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- 9. FOOTER -->
+    <footer class="site-footer">
+        <a href="#home" class="footer-brand">SLMB Café</a>
+        <p>Coffee • Conversations • Happiness</p>
+        <div class="footer-links">
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <p class="copyright">&copy; <span id="currentYear">2026</span> SLMB Café. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
